@@ -40,6 +40,7 @@ def get_warriors_got():
     rows = ["Jon Snow", "Daenerys Targaryen", "Arya Stark", "Tyrion Lannister", "Cersei Lannister", "Jaime Lannister", "Bran Stark", "Sansa Stark"]
     return rows
 
+
 @app.get("/cursosPLatzi")
 def get_cursos_platzi():
     rows = ["Docker", "Bash", "Linux", "Python", "JavaScript", "React", "Node.js", "SQL"]

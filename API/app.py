@@ -11,10 +11,12 @@ def get_familia():
     return rows
 
 
+
 @app.get("/superheroesDC")
 def get_superheroes():
     rows = ["Superman", "Batman", "Flash", "Linterna Verde", "Mujer maravilla", "Aquaman", "Shazam", "Cyborg"]
     return rows
+
 
 
 @app.get("/superheroesMarvel")
@@ -23,10 +25,12 @@ def get_superheroes_marvel():
     return rows
 
 
+
 @app.get("/LOTRWarriors")
 def get_lotr_warriors():
     rows = ["Frodo", "Sam", "Gandalf", "Aragorn", "Legolas", "Gimli", "Boromir", "Gollum", "El anillo"]
     return rows
+
 
 
 @app.get("/starwarsWarriors")
@@ -35,7 +39,14 @@ def get_starwars_warriors():
     return rows
 
 
+
 @app.get("/warriorsGOT")
 def get_warriors_got():
     rows = ["Jon Snow", "Daenerys Targaryen", "Arya Stark", "Tyrion Lannister", "Cersei Lannister", "Jaime Lannister", "Bran Stark", "Sansa Stark"]
+    return rows
+
+
+@app.get("/cursosPLatzi")
+def get_cursos_platzi():
+    rows = ["Docker", "Bash", "Linux", "Python", "JavaScript", "React", "Node.js", "SQL"]
     return rows
